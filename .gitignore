@@ -1,0 +1,15 @@
+# 敏感凭证（Telegram bot token 等）
+config.json
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志
+*.log
